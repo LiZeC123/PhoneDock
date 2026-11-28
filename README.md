@@ -73,3 +73,7 @@ MIUI 的后台清理会在锁屏或划掉任务时把整个进程杀掉（日志
 - 技术方案与实现细节：[DEV.md](DEV.md)
 - 开发环境与构建：[ENVIRONMENT.md](ENVIRONMENT.md)
 - 验证与验收记录：[VERIFY.md](VERIFY.md)
+
+## APP 图标
+
+芯片图标 by Tailwind Labs on <a href="https://icon-icons.com/zh/authors/982-tailwind-labs">Icon-Icons.com</a>
